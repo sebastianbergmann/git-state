@@ -16,6 +16,7 @@ use PHPUnit\Framework\TestCase;
 
 #[CoversClass(Builder::class)]
 #[CoversClass(GitCommandRunner::class)]
+#[UsesClass(ShellCommandRunnerImplementation::class)]
 #[UsesClass(State::class)]
 #[Small]
 final class BuilderTest extends TestCase
@@ -27,7 +28,12 @@ final class BuilderTest extends TestCase
 
     public function testDefaultRunnerIsUsedWhenNoneIsProvided(): void
     {
-        $this->assertInstanceOf(Builder::class, new Builder());
+        $runner = new GitCommandRunner(new ShellCommandRunnerImplementation);
+
+        $this->assertSame(
+            new Builder($runner)->commit(),
+            new Builder()->commit(),
+        );
     }
 
     public function testReturnsFalseWhenFirstCommandFails(): void

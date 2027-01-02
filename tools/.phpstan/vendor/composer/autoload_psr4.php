@@ -6,7 +6,8 @@ $vendorDir = dirname(__DIR__);
 $baseDir = dirname($vendorDir);
 
 return array(
-    'PHPStan\\' => array($vendorDir . '/phpstan/phpstan-strict-rules/src'),
+    'SebastianBergmann\\PHPStanRules\\' => array($vendorDir . '/sebastian/phpstan-rules/src'),
+    'PHPStan\\' => array($vendorDir . '/phpstan/phpstan-strict-rules/src', $vendorDir . '/phpstan/phpstan-phpunit/src', $vendorDir . '/phpstan/phpstan-deprecation-rules/src'),
     'Ergebnis\\Version\\' => array($vendorDir . '/ergebnis/version/src'),
     'Ergebnis\\PHPStan\\Rules\\' => array($vendorDir . '/ergebnis/phpstan-rules/src'),
 );
