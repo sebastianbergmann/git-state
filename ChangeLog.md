@@ -2,6 +2,12 @@
 
 All notable changes are documented in this file using the [Keep a CHANGELOG](https://keepachangelog.com/) principles.
 
+## [2.0.0] - 2027-02-05
+
+### Removed
+
+* This component is no longer supported on PHP 8.4
+
 ## [1.1.0] - 2026-10-21
 
 ### Added
@@ -12,5 +18,6 @@ All notable changes are documented in this file using the [Keep a CHANGELOG](htt
 
 * Initial release
 
+[2.0.0]: https://github.com/sebastianbergmann/git-state/compare/1.1...main
 [1.1.0]: https://github.com/sebastianbergmann/git-state/compare/1.0.0...1.1.0
 [1.0.0]: https://github.com/sebastianbergmann/git-state/compare/5a81afaa38ac1c23aa0012177a7f6b4504a2bf67...1.0.0
